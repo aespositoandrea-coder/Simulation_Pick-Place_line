@@ -34,6 +34,12 @@ Conveyor B1 → **Cartesian robot PP** → **Conveyor B2** → **Conveyor B2E** 
 
 Expected result: 10/10 parts in the Box, lot completed in 85 s.
 
+
+## Initial situation
+
+The initial configuration given by the assignment contains the source conveyor **B1** with the ten parts, the Cartesian robot **PP**, the obstacle **Grid** and the destination **Box**. Their position cannot be modified.
+
+![Initial situation](images/initial_situation.jpg)
 ## Contents
 
 | File / folder | Content |
