@@ -1,4 +1,4 @@
-# Pick and place factory simulation (Digital Factory Project Work)
+# Pick and place factory simulation
 
 Material handling system that moves the ten parts from the source conveyor **B1** into the destination **Box** in the Virtual Learning Factory Toolkit (VEB.js), routing them around the obstacle **Grid**. These are fixed elements of the factory layout: their position and model cannot be changed.
 
